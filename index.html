@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05070c">
+  <meta name="description" content="An interactive, cinematic personal website.">
+  <title>PERSONA 03 — Digital Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="edge-mark edge-mark--left" aria-hidden="true">NO. 03 <span>PERSONAL ARCHIVE</span></div>
+  <div class="edge-mark edge-mark--right" aria-hidden="true">EST. 2026 <span>ONLINE / ALWAYS</span></div>
+
+  <main id="app">
+    <section class="screen screen--home is-active" id="home" aria-label="Main menu">
+      <div class="backdrop" aria-hidden="true">
+        <div class="backdrop__orb"></div><div class="backdrop__ring backdrop__ring--one"></div>
+        <div class="backdrop__ring backdrop__ring--two"></div><div class="backdrop__cross">✳</div>
+        <div class="backdrop__word">PERSONA</div>
+      </div>
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Return to home"><span class="brand__symbol">P.</span><span>PERSONAL<br>DATABASE</span></a>
+        <div class="topbar__status"><i></i> SYSTEM ONLINE <span>•</span> <time id="clock">00:00:00</time></div>
+      </header>
+      <div class="home-layout">
+        <div class="intro">
+          <p class="eyebrow"><span class="eyebrow__line"></span> A LITTLE CORNER OF THE INTERNET</p>
+          <h1>YOUR<br><em>PERSONA.</em></h1>
+          <p class="intro__copy">A personal archive of things, thoughts, projects, and everything in between.</p>
+          <div class="intro__meta"><span>SELECT A DESTINATION</span><span>01 — 04</span></div>
+        </div>
+        <nav class="menu" aria-label="Main navigation">
+          <button class="menu-item is-selected" data-page="about" type="button"><span class="menu-item__number">01</span><span class="menu-item__label">ABOUT ME</span><span class="menu-item__arrow">↗</span></button>
+          <button class="menu-item" data-page="resume" type="button"><span class="menu-item__number">02</span><span class="menu-item__label">RESUME</span><span class="menu-item__arrow">↗</span></button>
+          <button class="menu-item" data-page="socials" type="button"><span class="menu-item__number">03</span><span class="menu-item__label">SOCIALS</span><span class="menu-item__arrow">↗</span></button>
+          <button class="menu-item" data-page="projects" type="button"><span class="menu-item__number">04</span><span class="menu-item__label">SIDE PROJECTS</span><span class="menu-item__arrow">↗</span></button>
+          <div class="menu-indicator"><span></span><span></span><span></span><span></span></div>
+        </nav>
+      </div>
+      <footer class="home-footer"><span>SCROLL LESS. EXPLORE MORE.</span><span class="key-hint"><kbd>↑</kbd><kbd>↓</kbd> NAVIGATE <b>↵</b> ENTER</span><span>© 2026 / PERSONAL SITE</span></footer>
+    </section>
+
+    <section class="screen content-screen" id="about" aria-labelledby="about-title" hidden>
+      <header class="page-header"><button class="back-button" data-home type="button">← <span>BACK TO MENU</span></button><span class="page-index">FILE 01 / ABOUT</span></header>
+      <div class="page-content about-grid">
+        <div><p class="eyebrow">A QUICK INTRODUCTION</p><h2 id="about-title">THE PERSON<br><em>BEHIND IT.</em></h2><p class="lead">A space to introduce yourself, your interests, and the things that make you who you are.</p><p class="body-copy">This page is yours to shape. Add a short bio, a few personal details, what you're learning, what inspires you, or whatever feels worth sharing.</p><div class="signature">END OF FILE <span>✳</span></div></div>
+        <aside class="profile-card"><div class="profile-card__top"><span>PROFILE / 001</span><span>● ACTIVE</span></div><div class="profile-card__portrait"><span>YOUR<br>PHOTO</span><i>✳</i></div><div class="profile-card__name">YOUR NAME</div><div class="profile-card__role">INDEPENDENT / CREATIVE / CURIOUS</div><div class="profile-card__stats"><div><b>∞</b><span>IDEAS</span></div><div><b>24/7</b><span>DAYDREAMING</span></div><div><b>01</b><span>OF ONE</span></div></div></aside>
+      </div>
+      <footer class="page-footer"><span>PERSONAL DATABASE</span><span>01 — 04</span></footer>
+    </section>
+
+    <section class="screen content-screen" id="resume" aria-labelledby="resume-title" hidden>
+      <header class="page-header"><button class="back-button" data-home type="button">← <span>BACK TO MENU</span></button><span class="page-index">FILE 02 / RESUME</span></header>
+      <div class="page-content resume-content"><p class="eyebrow">EXPERIENCE & DIRECTION</p><h2 id="resume-title">THE<br><em>JOURNEY.</em></h2><p class="lead">A living record of what you've learned and where you're headed.</p><div class="timeline"><article><span class="timeline__date">20XX — NOW</span><div><h3>YOUR CURRENT ROLE</h3><p>Add your current work, studies, or main focus here.</p></div><span class="timeline__tag">CURRENT</span></article><article><span class="timeline__date">20XX — 20XX</span><div><h3>PREVIOUS EXPERIENCE</h3><p>Describe a project, role, class, or experience that mattered.</p></div><span class="timeline__tag">PAST</span></article><article><span class="timeline__date">ALWAYS</span><div><h3>ALWAYS LEARNING</h3><p>Skills, interests, tools, and subjects you're exploring.</p></div><span class="timeline__tag">ONGOING</span></article></div></div>
+      <footer class="page-footer"><span>PERSONAL DATABASE</span><span>02 — 04</span></footer>
+    </section>
+
+    <section class="screen content-screen" id="socials" aria-labelledby="socials-title" hidden>
+      <header class="page-header"><button class="back-button" data-home type="button">← <span>BACK TO MENU</span></button><span class="page-index">FILE 03 / SOCIALS</span></header>
+      <div class="page-content socials-content"><p class="eyebrow">ELSEWHERE ON THE INTERNET</p><h2 id="socials-title">FIND<br><em>ME.</em></h2><p class="lead">Different tabs, same person. Add your links below.</p><div class="social-list"><a href="#" class="social-link" aria-label="Instagram link — edit this URL"><span class="social-link__icon">◎</span><span><small>PHOTO / STORIES</small><b>INSTAGRAM</b></span><span class="social-link__arrow">↗</span></a><a href="#" class="social-link" aria-label="TikTok link — edit this URL"><span class="social-link__icon">♪</span><span><small>SHORT FORM / VIDEO</small><b>TIKTOK</b></span><span class="social-link__arrow">↗</span></a><a href="#" class="social-link" aria-label="GitHub link — edit this URL"><span class="social-link__icon">⌘</span><span><small>CODE / EXPERIMENTS</small><b>GITHUB</b></span><span class="social-link__arrow">↗</span></a></div></div>
+      <footer class="page-footer"><span>PERSONAL DATABASE</span><span>03 — 04</span></footer>
+    </section>
+
+    <section class="screen content-screen" id="projects" aria-labelledby="projects-title" hidden>
+      <header class="page-header"><button class="back-button" data-home type="button">← <span>BACK TO MENU</span></button><span class="page-index">FILE 04 / PROJECTS</span></header>
+      <div class="page-content projects-content"><p class="eyebrow">MADE WITH CURIOSITY</p><h2 id="projects-title">SIDE<br><em>QUESTS.</em></h2><p class="lead">Experiments, little builds, and ideas that made it out of my notes app.</p><div class="project-grid"><article class="project-card"><span>PROJECT / 001</span><div class="project-card__art art-one">01</div><h3>PROJECT NAME</h3><p>A short description of something you've made.</p><a href="#" aria-label="Edit project one link">VIEW PROJECT ↗</a></article><article class="project-card"><span>PROJECT / 002</span><div class="project-card__art art-two">02</div><h3>PROJECT NAME</h3><p>A short description of another experiment.</p><a href="#" aria-label="Edit project two link">VIEW PROJECT ↗</a></article><article class="project-card"><span>PROJECT / 003</span><div class="project-card__art art-three">03</div><h3>PROJECT NAME</h3><p>Something you're currently exploring.</p><a href="#" aria-label="Edit project three link">VIEW PROJECT ↗</a></article></div></div>
+      <footer class="page-footer"><span>PERSONAL DATABASE</span><span>04 — 04</span></footer>
+    </section>
+  </main>
+  <div class="transition-flash" aria-hidden="true"></div>
+</body>
+</html>
